@@ -1,0 +1,15 @@
+# Publish only the repository-scoped skill and its human-facing documentation.
+*
+
+!.gitignore
+!README.md
+!LICENSE
+!.agents/
+!.agents/skills/
+!.agents/skills/cpp-whiteboard-coach/
+!.agents/skills/cpp-whiteboard-coach/**
+
+# Keep generated Python and macOS metadata out of the skill tree.
+**/__pycache__/
+*.py[cod]
+.DS_Store

@@ -1,0 +1,4 @@
+interface:
+  display_name: "C++ 白板编程教练"
+  short_description: "无IDE白板训练、题目对拍自检、语法修正评估与能力报告归档"
+  default_prompt: "使用 $cpp-whiteboard-coach 开始一次无 IDE、无补全、无编译器的 C++ 白板训练。"
